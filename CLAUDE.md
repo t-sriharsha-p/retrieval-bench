@@ -97,8 +97,16 @@ Three lines in the progress log: **did / blocked on / next.**
 
 ## 8. This project's budget
 
-**6 hrs/week nominal, 8 hrs/week ceiling.** Sunday residual + Monday overflow, starting after Mid-1 internals.
+Updated Dec 2026 (replaces the July 2026 schedule).
 
-This project **never** borrows from: the Sunday DSA deep block · the Sunday AWS block · the Monday academics anchor · Tue–Fri evenings · Saturday-evening rest.
+**Build slots:** Saturday 3-4 hrs + Sunday 2-3 hrs.
 
-If a week's academics or DSA go red, this project gets zero that week. That is the correct behaviour, not a failure.
+If academics go red in a week, this project gets zero that week. That is the correct behaviour, not a failure.
+
+**Who writes what:** core logic is written by hand. AI tools handle boilerplate and tests.
+
+---
+
+## 9. Status
+
+- **Phase 0 done** - 31 Dec 2026. Next: Phase 1 (thin vertical slice). Phase content in the build plan is valid; its July calendar dates are not.
